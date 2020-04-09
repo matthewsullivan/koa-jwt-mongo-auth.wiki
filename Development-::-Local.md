@@ -4,13 +4,9 @@ Install dependencies
     $ npm install
 
 #### Database
-Install Postgres
+Install MongoDB
 
-    https://postgresapp.com/
-
-Create database
-
-    $ createdb kjpa_test
+https://docs.mongodb.com/manual/administration/install-community/
 
 #### Setup
 Set environment and build database
