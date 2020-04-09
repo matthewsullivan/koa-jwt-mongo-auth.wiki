@@ -11,7 +11,7 @@ Install dependencies
 #### Database
 Install MongoDB
 
-   https://docs.mongodb.com/manual/administration/install-community/
+https://docs.mongodb.com/manual/administration/install-community/
 
 #### Setup
 Set environment and build database
